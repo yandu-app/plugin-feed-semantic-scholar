@@ -6,7 +6,7 @@ import type {
   FetchResult,
   FeedEntry,
   FormatCapability,
-  PaperExternalIds,
+  ItemExternalIds,
 } from '@yandu/types';
 
 interface SSPaper {
@@ -134,7 +134,7 @@ class SemanticScholarAdapter implements FeedAdapter {
     };
   }
 
-  resolveDownload(_externalIds: PaperExternalIds): { url: string; format: string; priority: number } | null {
+  resolveDownload(_externalIds: ItemExternalIds): { url: string; format: string; priority: number } | null {
     return null;
   }
 
