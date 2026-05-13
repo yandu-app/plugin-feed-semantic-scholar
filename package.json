@@ -1,5 +1,5 @@
 {
-  "name": "yandu-plugin-feed-semantic-scholar",
+  "name": "@yandu/plugin-feed-semantic-scholar",
   "version": "1.0.0",
   "description": "Yandu plugin: Semantic Scholar Feed",
   "type": "module",
