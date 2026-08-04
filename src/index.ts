@@ -6,8 +6,15 @@ import type {
   FetchResult,
   FeedEntry,
   FormatCapability,
-  ItemExternalIds,
 } from '@yandu/types';
+
+interface CompatibleExternalIds {
+  arxiv?: string;
+  doi?: string;
+  pmid?: string;
+  ieee?: string;
+  url?: string;
+}
 
 interface SSPaper {
   paperId: string;
@@ -134,7 +141,7 @@ class SemanticScholarAdapter implements FeedAdapter {
     };
   }
 
-  resolveDownload(_externalIds: ItemExternalIds): { url: string; format: string; priority: number } | null {
+  resolveDownload(_externalIds: CompatibleExternalIds): { url: string; format: string; priority: number } | null {
     return null;
   }
 
